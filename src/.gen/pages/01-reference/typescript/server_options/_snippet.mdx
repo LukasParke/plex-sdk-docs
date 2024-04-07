@@ -14,6 +14,7 @@ async function run() {
     const sdk = new PlexAPI({
         serverIdx: 0,
         accessToken: "<YOUR_API_KEY_HERE>",
+        xPlexClientIdentifier: "<value>",
     });
 
     const result = await sdk.server.getServerCapabilities();
@@ -44,6 +45,7 @@ async function run() {
     const sdk = new PlexAPI({
         serverURL: "{protocol}://{ip}:{port}",
         accessToken: "<YOUR_API_KEY_HERE>",
+        xPlexClientIdentifier: "<value>",
     });
 
     const result = await sdk.server.getServerCapabilities();
@@ -64,13 +66,13 @@ import { PlexAPI } from "@lukehagar/plexjs";
 
 async function run() {
     const sdk = new PlexAPI({
-        accessToken: "<YOUR_API_KEY_HERE>",
+        xPlexClientIdentifier: "<value>",
     });
 
-    const xPlexClientIdentifier = "<value>";
     const strong = false;
+    const xPlexClientIdentifier = "<value>";
 
-    const result = await sdk.plex.getPin(xPlexClientIdentifier, strong, {
+    const result = await sdk.plex.getPin(strong, xPlexClientIdentifier, {
         serverURL: "https://plex.tv/api/v2",
     });
 
