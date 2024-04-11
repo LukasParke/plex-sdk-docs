@@ -11,6 +11,7 @@ from plex_api.models import errors
 
 s = plex_api.PlexAPI(
     access_token="<YOUR_API_KEY_HERE>",
+    x_plex_client_identifier='<value>',
 )
 
 
@@ -27,6 +28,7 @@ except errors.SDKError as e:
 if res.object is not None:
     # handle response
     pass
+
 ```
 
 {/* End Python Errors */}
