@@ -14,14 +14,15 @@ import plex_api
 s = plex_api.PlexAPI(
     server_idx=0,
     access_token="<YOUR_API_KEY_HERE>",
+    x_plex_client_identifier='Postman',
 )
-
 
 res = s.server.get_server_capabilities()
 
 if res.object is not None:
     # handle response
     pass
+
 ```
 
 #### Variables
@@ -40,14 +41,15 @@ import plex_api
 s = plex_api.PlexAPI(
     server_url="{protocol}://{ip}:{port}",
     access_token="<YOUR_API_KEY_HERE>",
+    x_plex_client_identifier='Postman',
 )
-
 
 res = s.server.get_server_capabilities()
 
 if res.object is not None:
     # handle response
     pass
+
 ```
 
 ### Override Server URL Per-Operation
@@ -57,14 +59,14 @@ The server URL can also be overridden on a per-operation basis, provided a serve
 import plex_api
 
 s = plex_api.PlexAPI(
-    access_token="<YOUR_API_KEY_HERE>",
+    x_plex_client_identifier='Postman',
 )
 
-
-res = s.plex.get_pin(server_url="https://plex.tv/api/v2", x_plex_client_identifier='<value>', strong=False)
+res = s.plex.get_pin(strong=False, x_plex_client_identifier='Postman', server_url="https://plex.tv/api/v2")
 
 if res.object is not None:
     # handle response
     pass
+
 ```
 {/* End Python Server Options */}

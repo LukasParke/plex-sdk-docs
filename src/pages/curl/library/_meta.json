@@ -1,10 +1,10 @@
 {
   "get_file_hash": "Get File Hash",
-  "get_recently_added": "Get Recently Added",
   "get_libraries": "Get Libraries",
   "get_library": "Get Library",
   "delete_library": "Delete Library",
   "get_library_items": "Get Library Items",
+  "get_recently_added": "Get Recently Added",
   "refresh_library": "Refresh Library",
   "search_library": "Search Library",
   "get_metadata": "Get Metadata",

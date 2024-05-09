@@ -1,27 +1,30 @@
 lockVersion: 2.0.0
 id: 7fc33f51-d778-40ef-b094-90972c025d39
 management:
-  docChecksum: 278d186496d83d5830ba4870f8cad39d
+  docChecksum: 543cb95355401d2e3c2ba11a50d9dd94
   docVersion: 0.0.3
   speakeasyVersion: internal
-  generationVersion: 2.269.0
-  releaseVersion: 0.4.0
-  configChecksum: 36a0bdf87b71fb5e9239da9afe59ff45
+  generationVersion: 2.326.3
+  releaseVersion: 0.5.0
+  configChecksum: 24876d111b25d8697d4ea73fe3a6a715
   published: true
 features:
   docs:
-    constsAndDefaults: 0.1.0
-    core: 1.26.2
+    constsAndDefaults: 0.1.1
+    core: 1.26.4
     flattening: 0.1.0
-    globalSecurity: 0.1.1
+    globalSecurity: 0.1.4
     globalServerURLs: 0.1.1
+    globals: 0.2.1
     methodServerURLs: 0.1.1
-    nameOverrides: 0.1.0
+    nameOverrides: 0.1.1
+    unions: 0.1.3
 generatedFiles:
   - content/pages/01-reference/go/client_sdks/_snippet.mdx
   - content/pages/01-reference/go/client_sdks/client_sdks.mdx
   - content/pages/01-reference/go/custom_http_client/custom_http_client.mdx
   - content/pages/01-reference/go/errors/errors.mdx
+  - content/pages/01-reference/go/global_parameters/global_parameters.mdx
   - content/pages/01-reference/go/installation/installation.mdx
   - content/pages/01-reference/go/resources/activities/activities.mdx
   - content/pages/01-reference/go/resources/activities/cancel_server_activities/_header.mdx
@@ -34,6 +37,17 @@ generatedFiles:
   - content/pages/01-reference/go/resources/activities/get_server_activities/_response.mdx
   - content/pages/01-reference/go/resources/activities/get_server_activities/_usage.mdx
   - content/pages/01-reference/go/resources/activities/get_server_activities/get_server_activities.mdx
+  - content/pages/01-reference/go/resources/authentication/authentication.mdx
+  - content/pages/01-reference/go/resources/authentication/get_source_connection_information/_header.mdx
+  - content/pages/01-reference/go/resources/authentication/get_source_connection_information/_parameters.mdx
+  - content/pages/01-reference/go/resources/authentication/get_source_connection_information/_response.mdx
+  - content/pages/01-reference/go/resources/authentication/get_source_connection_information/_usage.mdx
+  - content/pages/01-reference/go/resources/authentication/get_source_connection_information/get_source_connection_information.mdx
+  - content/pages/01-reference/go/resources/authentication/get_transient_token/_header.mdx
+  - content/pages/01-reference/go/resources/authentication/get_transient_token/_parameters.mdx
+  - content/pages/01-reference/go/resources/authentication/get_transient_token/_response.mdx
+  - content/pages/01-reference/go/resources/authentication/get_transient_token/_usage.mdx
+  - content/pages/01-reference/go/resources/authentication/get_transient_token/get_transient_token.mdx
   - content/pages/01-reference/go/resources/butler/butler.mdx
   - content/pages/01-reference/go/resources/butler/get_butler_tasks/_header.mdx
   - content/pages/01-reference/go/resources/butler/get_butler_tasks/_parameters.mdx
@@ -91,11 +105,6 @@ generatedFiles:
   - content/pages/01-reference/go/resources/library/get_library/_response.mdx
   - content/pages/01-reference/go/resources/library/get_library/_usage.mdx
   - content/pages/01-reference/go/resources/library/get_library/get_library.mdx
-  - content/pages/01-reference/go/resources/library/get_library_items/_header.mdx
-  - content/pages/01-reference/go/resources/library/get_library_items/_parameters.mdx
-  - content/pages/01-reference/go/resources/library/get_library_items/_response.mdx
-  - content/pages/01-reference/go/resources/library/get_library_items/_usage.mdx
-  - content/pages/01-reference/go/resources/library/get_library_items/get_library_items.mdx
   - content/pages/01-reference/go/resources/library/get_metadata/_header.mdx
   - content/pages/01-reference/go/resources/library/get_metadata/_parameters.mdx
   - content/pages/01-reference/go/resources/library/get_metadata/_response.mdx
@@ -232,17 +241,6 @@ generatedFiles:
   - content/pages/01-reference/go/resources/search/perform_voice_search/_usage.mdx
   - content/pages/01-reference/go/resources/search/perform_voice_search/perform_voice_search.mdx
   - content/pages/01-reference/go/resources/search/search.mdx
-  - content/pages/01-reference/go/resources/security/get_source_connection_information/_header.mdx
-  - content/pages/01-reference/go/resources/security/get_source_connection_information/_parameters.mdx
-  - content/pages/01-reference/go/resources/security/get_source_connection_information/_response.mdx
-  - content/pages/01-reference/go/resources/security/get_source_connection_information/_usage.mdx
-  - content/pages/01-reference/go/resources/security/get_source_connection_information/get_source_connection_information.mdx
-  - content/pages/01-reference/go/resources/security/get_transient_token/_header.mdx
-  - content/pages/01-reference/go/resources/security/get_transient_token/_parameters.mdx
-  - content/pages/01-reference/go/resources/security/get_transient_token/_response.mdx
-  - content/pages/01-reference/go/resources/security/get_transient_token/_usage.mdx
-  - content/pages/01-reference/go/resources/security/get_transient_token/get_transient_token.mdx
-  - content/pages/01-reference/go/resources/security/security.mdx
   - content/pages/01-reference/go/resources/server/get_available_clients/_header.mdx
   - content/pages/01-reference/go/resources/server/get_available_clients/_parameters.mdx
   - content/pages/01-reference/go/resources/server/get_available_clients/_response.mdx
@@ -344,6 +342,7 @@ generatedFiles:
   - content/pages/01-reference/python/client_sdks/client_sdks.mdx
   - content/pages/01-reference/python/custom_http_client/custom_http_client.mdx
   - content/pages/01-reference/python/errors/errors.mdx
+  - content/pages/01-reference/python/global_parameters/global_parameters.mdx
   - content/pages/01-reference/python/installation/installation.mdx
   - content/pages/01-reference/python/resources/activities/activities.mdx
   - content/pages/01-reference/python/resources/activities/cancel_server_activities/_header.mdx
@@ -356,6 +355,17 @@ generatedFiles:
   - content/pages/01-reference/python/resources/activities/get_server_activities/_response.mdx
   - content/pages/01-reference/python/resources/activities/get_server_activities/_usage.mdx
   - content/pages/01-reference/python/resources/activities/get_server_activities/get_server_activities.mdx
+  - content/pages/01-reference/python/resources/authentication/authentication.mdx
+  - content/pages/01-reference/python/resources/authentication/get_source_connection_information/_header.mdx
+  - content/pages/01-reference/python/resources/authentication/get_source_connection_information/_parameters.mdx
+  - content/pages/01-reference/python/resources/authentication/get_source_connection_information/_response.mdx
+  - content/pages/01-reference/python/resources/authentication/get_source_connection_information/_usage.mdx
+  - content/pages/01-reference/python/resources/authentication/get_source_connection_information/get_source_connection_information.mdx
+  - content/pages/01-reference/python/resources/authentication/get_transient_token/_header.mdx
+  - content/pages/01-reference/python/resources/authentication/get_transient_token/_parameters.mdx
+  - content/pages/01-reference/python/resources/authentication/get_transient_token/_response.mdx
+  - content/pages/01-reference/python/resources/authentication/get_transient_token/_usage.mdx
+  - content/pages/01-reference/python/resources/authentication/get_transient_token/get_transient_token.mdx
   - content/pages/01-reference/python/resources/butler/butler.mdx
   - content/pages/01-reference/python/resources/butler/get_butler_tasks/_header.mdx
   - content/pages/01-reference/python/resources/butler/get_butler_tasks/_parameters.mdx
@@ -413,11 +423,6 @@ generatedFiles:
   - content/pages/01-reference/python/resources/library/get_library/_response.mdx
   - content/pages/01-reference/python/resources/library/get_library/_usage.mdx
   - content/pages/01-reference/python/resources/library/get_library/get_library.mdx
-  - content/pages/01-reference/python/resources/library/get_library_items/_header.mdx
-  - content/pages/01-reference/python/resources/library/get_library_items/_parameters.mdx
-  - content/pages/01-reference/python/resources/library/get_library_items/_response.mdx
-  - content/pages/01-reference/python/resources/library/get_library_items/_usage.mdx
-  - content/pages/01-reference/python/resources/library/get_library_items/get_library_items.mdx
   - content/pages/01-reference/python/resources/library/get_metadata/_header.mdx
   - content/pages/01-reference/python/resources/library/get_metadata/_parameters.mdx
   - content/pages/01-reference/python/resources/library/get_metadata/_response.mdx
@@ -554,17 +559,6 @@ generatedFiles:
   - content/pages/01-reference/python/resources/search/perform_voice_search/_usage.mdx
   - content/pages/01-reference/python/resources/search/perform_voice_search/perform_voice_search.mdx
   - content/pages/01-reference/python/resources/search/search.mdx
-  - content/pages/01-reference/python/resources/security/get_source_connection_information/_header.mdx
-  - content/pages/01-reference/python/resources/security/get_source_connection_information/_parameters.mdx
-  - content/pages/01-reference/python/resources/security/get_source_connection_information/_response.mdx
-  - content/pages/01-reference/python/resources/security/get_source_connection_information/_usage.mdx
-  - content/pages/01-reference/python/resources/security/get_source_connection_information/get_source_connection_information.mdx
-  - content/pages/01-reference/python/resources/security/get_transient_token/_header.mdx
-  - content/pages/01-reference/python/resources/security/get_transient_token/_parameters.mdx
-  - content/pages/01-reference/python/resources/security/get_transient_token/_response.mdx
-  - content/pages/01-reference/python/resources/security/get_transient_token/_usage.mdx
-  - content/pages/01-reference/python/resources/security/get_transient_token/get_transient_token.mdx
-  - content/pages/01-reference/python/resources/security/security.mdx
   - content/pages/01-reference/python/resources/server/get_available_clients/_header.mdx
   - content/pages/01-reference/python/resources/server/get_available_clients/_parameters.mdx
   - content/pages/01-reference/python/resources/server/get_available_clients/_response.mdx
@@ -666,6 +660,7 @@ generatedFiles:
   - content/pages/01-reference/typescript/client_sdks/client_sdks.mdx
   - content/pages/01-reference/typescript/custom_http_client/custom_http_client.mdx
   - content/pages/01-reference/typescript/errors/errors.mdx
+  - content/pages/01-reference/typescript/global_parameters/global_parameters.mdx
   - content/pages/01-reference/typescript/installation/installation.mdx
   - content/pages/01-reference/typescript/resources/activities/activities.mdx
   - content/pages/01-reference/typescript/resources/activities/cancel_server_activities/_header.mdx
@@ -678,6 +673,17 @@ generatedFiles:
   - content/pages/01-reference/typescript/resources/activities/get_server_activities/_response.mdx
   - content/pages/01-reference/typescript/resources/activities/get_server_activities/_usage.mdx
   - content/pages/01-reference/typescript/resources/activities/get_server_activities/get_server_activities.mdx
+  - content/pages/01-reference/typescript/resources/authentication/authentication.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_source_connection_information/_header.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_source_connection_information/_parameters.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_source_connection_information/_response.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_source_connection_information/_usage.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_source_connection_information/get_source_connection_information.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_transient_token/_header.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_transient_token/_parameters.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_transient_token/_response.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_transient_token/_usage.mdx
+  - content/pages/01-reference/typescript/resources/authentication/get_transient_token/get_transient_token.mdx
   - content/pages/01-reference/typescript/resources/butler/butler.mdx
   - content/pages/01-reference/typescript/resources/butler/get_butler_tasks/_header.mdx
   - content/pages/01-reference/typescript/resources/butler/get_butler_tasks/_parameters.mdx
@@ -735,11 +741,6 @@ generatedFiles:
   - content/pages/01-reference/typescript/resources/library/get_library/_response.mdx
   - content/pages/01-reference/typescript/resources/library/get_library/_usage.mdx
   - content/pages/01-reference/typescript/resources/library/get_library/get_library.mdx
-  - content/pages/01-reference/typescript/resources/library/get_library_items/_header.mdx
-  - content/pages/01-reference/typescript/resources/library/get_library_items/_parameters.mdx
-  - content/pages/01-reference/typescript/resources/library/get_library_items/_response.mdx
-  - content/pages/01-reference/typescript/resources/library/get_library_items/_usage.mdx
-  - content/pages/01-reference/typescript/resources/library/get_library_items/get_library_items.mdx
   - content/pages/01-reference/typescript/resources/library/get_metadata/_header.mdx
   - content/pages/01-reference/typescript/resources/library/get_metadata/_parameters.mdx
   - content/pages/01-reference/typescript/resources/library/get_metadata/_response.mdx
@@ -876,17 +877,6 @@ generatedFiles:
   - content/pages/01-reference/typescript/resources/search/perform_voice_search/_usage.mdx
   - content/pages/01-reference/typescript/resources/search/perform_voice_search/perform_voice_search.mdx
   - content/pages/01-reference/typescript/resources/search/search.mdx
-  - content/pages/01-reference/typescript/resources/security/get_source_connection_information/_header.mdx
-  - content/pages/01-reference/typescript/resources/security/get_source_connection_information/_parameters.mdx
-  - content/pages/01-reference/typescript/resources/security/get_source_connection_information/_response.mdx
-  - content/pages/01-reference/typescript/resources/security/get_source_connection_information/_usage.mdx
-  - content/pages/01-reference/typescript/resources/security/get_source_connection_information/get_source_connection_information.mdx
-  - content/pages/01-reference/typescript/resources/security/get_transient_token/_header.mdx
-  - content/pages/01-reference/typescript/resources/security/get_transient_token/_parameters.mdx
-  - content/pages/01-reference/typescript/resources/security/get_transient_token/_response.mdx
-  - content/pages/01-reference/typescript/resources/security/get_transient_token/_usage.mdx
-  - content/pages/01-reference/typescript/resources/security/get_transient_token/get_transient_token.mdx
-  - content/pages/01-reference/typescript/resources/security/security.mdx
   - content/pages/01-reference/typescript/resources/server/get_available_clients/_header.mdx
   - content/pages/01-reference/typescript/resources/server/get_available_clients/_parameters.mdx
   - content/pages/01-reference/typescript/resources/server/get_available_clients/_response.mdx
@@ -984,6 +974,8 @@ generatedFiles:
   - content/pages/01-reference/typescript/resources/video/video.mdx
   - content/pages/01-reference/typescript/security_options/security_options.mdx
   - content/pages/01-reference/typescript/server_options/server_options.mdx
+  - content/types/models/components/http_metadata/go.mdx
+  - content/types/models/components/http_metadata/python.mdx
   - content/types/models/components/http_metadata/typescript.mdx
   - content/types/models/components/security/go.mdx
   - content/types/models/components/security/python.mdx
@@ -1436,42 +1428,6 @@ generatedFiles:
   - content/types/models/operations/get_library_hubs_writer/go.mdx
   - content/types/models/operations/get_library_hubs_writer/python.mdx
   - content/types/models/operations/get_library_hubs_writer/typescript.mdx
-  - content/types/models/operations/get_library_items_country/go.mdx
-  - content/types/models/operations/get_library_items_country/python.mdx
-  - content/types/models/operations/get_library_items_country/typescript.mdx
-  - content/types/models/operations/get_library_items_director/go.mdx
-  - content/types/models/operations/get_library_items_director/python.mdx
-  - content/types/models/operations/get_library_items_director/typescript.mdx
-  - content/types/models/operations/get_library_items_genre/go.mdx
-  - content/types/models/operations/get_library_items_genre/python.mdx
-  - content/types/models/operations/get_library_items_genre/typescript.mdx
-  - content/types/models/operations/get_library_items_media/go.mdx
-  - content/types/models/operations/get_library_items_media/python.mdx
-  - content/types/models/operations/get_library_items_media/typescript.mdx
-  - content/types/models/operations/get_library_items_media_container/go.mdx
-  - content/types/models/operations/get_library_items_media_container/python.mdx
-  - content/types/models/operations/get_library_items_media_container/typescript.mdx
-  - content/types/models/operations/get_library_items_metadata/go.mdx
-  - content/types/models/operations/get_library_items_metadata/python.mdx
-  - content/types/models/operations/get_library_items_metadata/typescript.mdx
-  - content/types/models/operations/get_library_items_part/go.mdx
-  - content/types/models/operations/get_library_items_part/python.mdx
-  - content/types/models/operations/get_library_items_part/typescript.mdx
-  - content/types/models/operations/get_library_items_request/go.mdx
-  - content/types/models/operations/get_library_items_request/python.mdx
-  - content/types/models/operations/get_library_items_request/typescript.mdx
-  - content/types/models/operations/get_library_items_response/go.mdx
-  - content/types/models/operations/get_library_items_response/python.mdx
-  - content/types/models/operations/get_library_items_response/typescript.mdx
-  - content/types/models/operations/get_library_items_response_body/go.mdx
-  - content/types/models/operations/get_library_items_response_body/python.mdx
-  - content/types/models/operations/get_library_items_response_body/typescript.mdx
-  - content/types/models/operations/get_library_items_role/go.mdx
-  - content/types/models/operations/get_library_items_role/python.mdx
-  - content/types/models/operations/get_library_items_role/typescript.mdx
-  - content/types/models/operations/get_library_items_writer/go.mdx
-  - content/types/models/operations/get_library_items_writer/python.mdx
-  - content/types/models/operations/get_library_items_writer/typescript.mdx
   - content/types/models/operations/get_library_media_container/go.mdx
   - content/types/models/operations/get_library_media_container/python.mdx
   - content/types/models/operations/get_library_media_container/typescript.mdx
@@ -2021,9 +1977,6 @@ generatedFiles:
   - content/types/models/operations/stream/go.mdx
   - content/types/models/operations/stream/python.mdx
   - content/types/models/operations/stream/typescript.mdx
-  - content/types/models/operations/tag/go.mdx
-  - content/types/models/operations/tag/python.mdx
-  - content/types/models/operations/tag/typescript.mdx
   - content/types/models/operations/task_name/go.mdx
   - content/types/models/operations/task_name/python.mdx
   - content/types/models/operations/task_name/typescript.mdx
@@ -2369,12 +2322,6 @@ generatedFiles:
   - content/pages/01-reference/curl/resources/library/delete_library/_parameters.mdx
   - content/pages/01-reference/curl/resources/library/delete_library/_usage.mdx
   - content/pages/01-reference/curl/resources/library/delete_library/_header.mdx
-  - content/pages/01-reference/curl/resources/library/get_library_items/get_library_items.mdx
-  - content/pages/01-reference/curl/resources/library/get_library_items/_authentication.mdx
-  - content/pages/01-reference/curl/resources/library/get_library_items/_response.mdx
-  - content/pages/01-reference/curl/resources/library/get_library_items/_parameters.mdx
-  - content/pages/01-reference/curl/resources/library/get_library_items/_usage.mdx
-  - content/pages/01-reference/curl/resources/library/get_library_items/_header.mdx
   - content/pages/01-reference/curl/resources/library/refresh_library/refresh_library.mdx
   - content/pages/01-reference/curl/resources/library/refresh_library/_authentication.mdx
   - content/pages/01-reference/curl/resources/library/refresh_library/_response.mdx
@@ -2492,19 +2439,19 @@ generatedFiles:
   - content/pages/01-reference/curl/resources/playlists/upload_playlist/_parameters.mdx
   - content/pages/01-reference/curl/resources/playlists/upload_playlist/_usage.mdx
   - content/pages/01-reference/curl/resources/playlists/upload_playlist/_header.mdx
-  - content/pages/01-reference/curl/resources/security/security.mdx
-  - content/pages/01-reference/curl/resources/security/get_transient_token/get_transient_token.mdx
-  - content/pages/01-reference/curl/resources/security/get_transient_token/_authentication.mdx
-  - content/pages/01-reference/curl/resources/security/get_transient_token/_response.mdx
-  - content/pages/01-reference/curl/resources/security/get_transient_token/_parameters.mdx
-  - content/pages/01-reference/curl/resources/security/get_transient_token/_usage.mdx
-  - content/pages/01-reference/curl/resources/security/get_transient_token/_header.mdx
-  - content/pages/01-reference/curl/resources/security/get_source_connection_information/get_source_connection_information.mdx
-  - content/pages/01-reference/curl/resources/security/get_source_connection_information/_authentication.mdx
-  - content/pages/01-reference/curl/resources/security/get_source_connection_information/_response.mdx
-  - content/pages/01-reference/curl/resources/security/get_source_connection_information/_parameters.mdx
-  - content/pages/01-reference/curl/resources/security/get_source_connection_information/_usage.mdx
-  - content/pages/01-reference/curl/resources/security/get_source_connection_information/_header.mdx
+  - content/pages/01-reference/curl/resources/authentication/authentication.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_transient_token/get_transient_token.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_transient_token/_authentication.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_transient_token/_response.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_transient_token/_parameters.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_transient_token/_usage.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_transient_token/_header.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_source_connection_information/get_source_connection_information.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_source_connection_information/_authentication.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_source_connection_information/_response.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_source_connection_information/_parameters.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_source_connection_information/_usage.mdx
+  - content/pages/01-reference/curl/resources/authentication/get_source_connection_information/_header.mdx
   - content/pages/01-reference/curl/resources/statistics/statistics.mdx
   - content/pages/01-reference/curl/resources/statistics/get_statistics/get_statistics.mdx
   - content/pages/01-reference/curl/resources/statistics/get_statistics/_authentication.mdx
@@ -2746,19 +2693,6 @@ generatedFiles:
   - content/types/operations/delete_library_errors/curl.mdx
   - content/types/operations/delete_library_response_body/curl.mdx
   - content/types/operations/delete_library_response/curl.mdx
-  - content/types/operations/tag/curl.mdx
-  - content/types/operations/get_library_items_request/curl.mdx
-  - content/types/operations/get_library_items_part/curl.mdx
-  - content/types/operations/get_library_items_media/curl.mdx
-  - content/types/operations/get_library_items_genre/curl.mdx
-  - content/types/operations/get_library_items_country/curl.mdx
-  - content/types/operations/get_library_items_director/curl.mdx
-  - content/types/operations/get_library_items_writer/curl.mdx
-  - content/types/operations/get_library_items_role/curl.mdx
-  - content/types/operations/get_library_items_metadata/curl.mdx
-  - content/types/operations/get_library_items_media_container/curl.mdx
-  - content/types/operations/get_library_items_response_body/curl.mdx
-  - content/types/operations/get_library_items_response/curl.mdx
   - content/types/operations/refresh_library_request/curl.mdx
   - content/types/operations/refresh_library_errors/curl.mdx
   - content/types/operations/refresh_library_response_body/curl.mdx
@@ -3080,6 +3014,9 @@ generatedFiles:
   - src/.gen/pages/01-reference/python/errors/_snippet.mdx
   - src/.gen/pages/01-reference/python/errors/errors.mdx
   - src/.gen/pages/01-reference/python/errors/errors_content.mdx
+  - src/.gen/pages/01-reference/python/global_parameters/_snippet.mdx
+  - src/.gen/pages/01-reference/python/global_parameters/global_parameters.mdx
+  - src/.gen/pages/01-reference/python/global_parameters/global_parameters_content.mdx
   - src/.gen/pages/01-reference/python/installation/_snippet.mdx
   - src/.gen/pages/01-reference/python/installation/installation.mdx
   - src/.gen/pages/01-reference/python/installation/installation_content.mdx
@@ -3097,6 +3034,20 @@ generatedFiles:
   - src/.gen/pages/01-reference/python/resources/activities/get_server_activities/get_server_activities_content.mdx
   - src/.gen/pages/01-reference/python/resources/activities/activities.mdx
   - src/.gen/pages/01-reference/python/resources/activities/activities_content.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_source_connection_information/_header.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_source_connection_information/_parameters.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_source_connection_information/_response.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_source_connection_information/_usage.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_source_connection_information/get_source_connection_information.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_source_connection_information/get_source_connection_information_content.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_transient_token/_header.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_transient_token/_parameters.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_transient_token/_response.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_transient_token/_usage.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_transient_token/get_transient_token.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/get_transient_token/get_transient_token_content.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/authentication.mdx
+  - src/.gen/pages/01-reference/python/resources/authentication/authentication_content.mdx
   - src/.gen/pages/01-reference/python/resources/butler/get_butler_tasks/_header.mdx
   - src/.gen/pages/01-reference/python/resources/butler/get_butler_tasks/_parameters.mdx
   - src/.gen/pages/01-reference/python/resources/butler/get_butler_tasks/_response.mdx
@@ -3167,12 +3118,6 @@ generatedFiles:
   - src/.gen/pages/01-reference/python/resources/library/get_library/_usage.mdx
   - src/.gen/pages/01-reference/python/resources/library/get_library/get_library.mdx
   - src/.gen/pages/01-reference/python/resources/library/get_library/get_library_content.mdx
-  - src/.gen/pages/01-reference/python/resources/library/get_library_items/_header.mdx
-  - src/.gen/pages/01-reference/python/resources/library/get_library_items/_parameters.mdx
-  - src/.gen/pages/01-reference/python/resources/library/get_library_items/_response.mdx
-  - src/.gen/pages/01-reference/python/resources/library/get_library_items/_usage.mdx
-  - src/.gen/pages/01-reference/python/resources/library/get_library_items/get_library_items.mdx
-  - src/.gen/pages/01-reference/python/resources/library/get_library_items/get_library_items_content.mdx
   - src/.gen/pages/01-reference/python/resources/library/get_metadata/_header.mdx
   - src/.gen/pages/01-reference/python/resources/library/get_metadata/_parameters.mdx
   - src/.gen/pages/01-reference/python/resources/library/get_metadata/_response.mdx
@@ -3341,20 +3286,6 @@ generatedFiles:
   - src/.gen/pages/01-reference/python/resources/search/perform_voice_search/perform_voice_search_content.mdx
   - src/.gen/pages/01-reference/python/resources/search/search.mdx
   - src/.gen/pages/01-reference/python/resources/search/search_content.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_source_connection_information/_header.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_source_connection_information/_parameters.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_source_connection_information/_response.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_source_connection_information/_usage.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_source_connection_information/get_source_connection_information.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_source_connection_information/get_source_connection_information_content.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_transient_token/_header.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_transient_token/_parameters.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_transient_token/_response.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_transient_token/_usage.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_transient_token/get_transient_token.mdx
-  - src/.gen/pages/01-reference/python/resources/security/get_transient_token/get_transient_token_content.mdx
-  - src/.gen/pages/01-reference/python/resources/security/security.mdx
-  - src/.gen/pages/01-reference/python/resources/security/security_content.mdx
   - src/.gen/pages/01-reference/python/resources/server/get_available_clients/_header.mdx
   - src/.gen/pages/01-reference/python/resources/server/get_available_clients/_parameters.mdx
   - src/.gen/pages/01-reference/python/resources/server/get_available_clients/_response.mdx
@@ -3486,12 +3417,16 @@ generatedFiles:
   - src/pages/python/client_sdks/_meta.json
   - src/pages/python/custom_http_client/_meta.json
   - src/pages/python/errors/_meta.json
+  - src/pages/python/global_parameters/_meta.json
   - src/pages/python/installation/_meta.json
   - src/pages/python/security_options/_meta.json
   - src/pages/python/server_options/_meta.json
   - src/pages/python/activities/cancel_server_activities/_meta.json
   - src/pages/python/activities/get_server_activities/_meta.json
   - src/pages/python/activities/_meta.json
+  - src/pages/python/authentication/get_source_connection_information/_meta.json
+  - src/pages/python/authentication/get_transient_token/_meta.json
+  - src/pages/python/authentication/_meta.json
   - src/pages/python/butler/get_butler_tasks/_meta.json
   - src/pages/python/butler/start_all_tasks/_meta.json
   - src/pages/python/butler/start_task/_meta.json
@@ -3505,7 +3440,6 @@ generatedFiles:
   - src/pages/python/library/get_file_hash/_meta.json
   - src/pages/python/library/get_libraries/_meta.json
   - src/pages/python/library/get_library/_meta.json
-  - src/pages/python/library/get_library_items/_meta.json
   - src/pages/python/library/get_metadata/_meta.json
   - src/pages/python/library/get_metadata_children/_meta.json
   - src/pages/python/library/get_on_deck/_meta.json
@@ -3533,17 +3467,11 @@ generatedFiles:
   - src/pages/python/playlists/_meta.json
   - src/pages/python/plex/get_pin/_meta.json
   - src/pages/python/plex/get_token/_meta.json
-  - src/pages/python/plex/tv/get_pin/_meta.json
-  - src/pages/python/plex/tv/get_token/_meta.json
-  - src/pages/python/plex/tv/_meta.json
   - src/pages/python/plex/_meta.json
   - src/pages/python/search/get_search_results/_meta.json
   - src/pages/python/search/perform_search/_meta.json
   - src/pages/python/search/perform_voice_search/_meta.json
   - src/pages/python/search/_meta.json
-  - src/pages/python/security/get_source_connection_information/_meta.json
-  - src/pages/python/security/get_transient_token/_meta.json
-  - src/pages/python/security/_meta.json
   - src/pages/python/server/get_available_clients/_meta.json
   - src/pages/python/server/get_devices/_meta.json
   - src/pages/python/server/get_my_plex_account/_meta.json
@@ -3578,6 +3506,9 @@ generatedFiles:
   - src/.gen/pages/01-reference/typescript/errors/_snippet.mdx
   - src/.gen/pages/01-reference/typescript/errors/errors.mdx
   - src/.gen/pages/01-reference/typescript/errors/errors_content.mdx
+  - src/.gen/pages/01-reference/typescript/global_parameters/_snippet.mdx
+  - src/.gen/pages/01-reference/typescript/global_parameters/global_parameters.mdx
+  - src/.gen/pages/01-reference/typescript/global_parameters/global_parameters_content.mdx
   - src/.gen/pages/01-reference/typescript/installation/_snippet.mdx
   - src/.gen/pages/01-reference/typescript/installation/installation.mdx
   - src/.gen/pages/01-reference/typescript/installation/installation_content.mdx
@@ -3595,6 +3526,20 @@ generatedFiles:
   - src/.gen/pages/01-reference/typescript/resources/activities/get_server_activities/get_server_activities_content.mdx
   - src/.gen/pages/01-reference/typescript/resources/activities/activities.mdx
   - src/.gen/pages/01-reference/typescript/resources/activities/activities_content.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_source_connection_information/_header.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_source_connection_information/_parameters.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_source_connection_information/_response.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_source_connection_information/_usage.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_source_connection_information/get_source_connection_information.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_source_connection_information/get_source_connection_information_content.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_transient_token/_header.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_transient_token/_parameters.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_transient_token/_response.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_transient_token/_usage.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_transient_token/get_transient_token.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/get_transient_token/get_transient_token_content.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/authentication.mdx
+  - src/.gen/pages/01-reference/typescript/resources/authentication/authentication_content.mdx
   - src/.gen/pages/01-reference/typescript/resources/butler/get_butler_tasks/_header.mdx
   - src/.gen/pages/01-reference/typescript/resources/butler/get_butler_tasks/_parameters.mdx
   - src/.gen/pages/01-reference/typescript/resources/butler/get_butler_tasks/_response.mdx
@@ -3665,12 +3610,6 @@ generatedFiles:
   - src/.gen/pages/01-reference/typescript/resources/library/get_library/_usage.mdx
   - src/.gen/pages/01-reference/typescript/resources/library/get_library/get_library.mdx
   - src/.gen/pages/01-reference/typescript/resources/library/get_library/get_library_content.mdx
-  - src/.gen/pages/01-reference/typescript/resources/library/get_library_items/_header.mdx
-  - src/.gen/pages/01-reference/typescript/resources/library/get_library_items/_parameters.mdx
-  - src/.gen/pages/01-reference/typescript/resources/library/get_library_items/_response.mdx
-  - src/.gen/pages/01-reference/typescript/resources/library/get_library_items/_usage.mdx
-  - src/.gen/pages/01-reference/typescript/resources/library/get_library_items/get_library_items.mdx
-  - src/.gen/pages/01-reference/typescript/resources/library/get_library_items/get_library_items_content.mdx
   - src/.gen/pages/01-reference/typescript/resources/library/get_metadata/_header.mdx
   - src/.gen/pages/01-reference/typescript/resources/library/get_metadata/_parameters.mdx
   - src/.gen/pages/01-reference/typescript/resources/library/get_metadata/_response.mdx
@@ -3839,20 +3778,6 @@ generatedFiles:
   - src/.gen/pages/01-reference/typescript/resources/search/perform_voice_search/perform_voice_search_content.mdx
   - src/.gen/pages/01-reference/typescript/resources/search/search.mdx
   - src/.gen/pages/01-reference/typescript/resources/search/search_content.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_source_connection_information/_header.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_source_connection_information/_parameters.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_source_connection_information/_response.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_source_connection_information/_usage.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_source_connection_information/get_source_connection_information.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_source_connection_information/get_source_connection_information_content.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_transient_token/_header.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_transient_token/_parameters.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_transient_token/_response.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_transient_token/_usage.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_transient_token/get_transient_token.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/get_transient_token/get_transient_token_content.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/security.mdx
-  - src/.gen/pages/01-reference/typescript/resources/security/security_content.mdx
   - src/.gen/pages/01-reference/typescript/resources/server/get_available_clients/_header.mdx
   - src/.gen/pages/01-reference/typescript/resources/server/get_available_clients/_parameters.mdx
   - src/.gen/pages/01-reference/typescript/resources/server/get_available_clients/_response.mdx
@@ -3984,12 +3909,16 @@ generatedFiles:
   - src/pages/typescript/client_sdks/_meta.json
   - src/pages/typescript/custom_http_client/_meta.json
   - src/pages/typescript/errors/_meta.json
+  - src/pages/typescript/global_parameters/_meta.json
   - src/pages/typescript/installation/_meta.json
   - src/pages/typescript/security_options/_meta.json
   - src/pages/typescript/server_options/_meta.json
   - src/pages/typescript/activities/cancel_server_activities/_meta.json
   - src/pages/typescript/activities/get_server_activities/_meta.json
   - src/pages/typescript/activities/_meta.json
+  - src/pages/typescript/authentication/get_source_connection_information/_meta.json
+  - src/pages/typescript/authentication/get_transient_token/_meta.json
+  - src/pages/typescript/authentication/_meta.json
   - src/pages/typescript/butler/get_butler_tasks/_meta.json
   - src/pages/typescript/butler/start_all_tasks/_meta.json
   - src/pages/typescript/butler/start_task/_meta.json
@@ -4003,7 +3932,6 @@ generatedFiles:
   - src/pages/typescript/library/get_file_hash/_meta.json
   - src/pages/typescript/library/get_libraries/_meta.json
   - src/pages/typescript/library/get_library/_meta.json
-  - src/pages/typescript/library/get_library_items/_meta.json
   - src/pages/typescript/library/get_metadata/_meta.json
   - src/pages/typescript/library/get_metadata_children/_meta.json
   - src/pages/typescript/library/get_on_deck/_meta.json
@@ -4031,17 +3959,11 @@ generatedFiles:
   - src/pages/typescript/playlists/_meta.json
   - src/pages/typescript/plex/get_pin/_meta.json
   - src/pages/typescript/plex/get_token/_meta.json
-  - src/pages/typescript/plex/tv/get_pin/_meta.json
-  - src/pages/typescript/plex/tv/get_token/_meta.json
-  - src/pages/typescript/plex/tv/_meta.json
   - src/pages/typescript/plex/_meta.json
   - src/pages/typescript/search/get_search_results/_meta.json
   - src/pages/typescript/search/perform_search/_meta.json
   - src/pages/typescript/search/perform_voice_search/_meta.json
   - src/pages/typescript/search/_meta.json
-  - src/pages/typescript/security/get_source_connection_information/_meta.json
-  - src/pages/typescript/security/get_transient_token/_meta.json
-  - src/pages/typescript/security/_meta.json
   - src/pages/typescript/server/get_available_clients/_meta.json
   - src/pages/typescript/server/get_devices/_meta.json
   - src/pages/typescript/server/get_my_plex_account/_meta.json
@@ -4076,6 +3998,9 @@ generatedFiles:
   - src/.gen/pages/01-reference/go/errors/_snippet.mdx
   - src/.gen/pages/01-reference/go/errors/errors.mdx
   - src/.gen/pages/01-reference/go/errors/errors_content.mdx
+  - src/.gen/pages/01-reference/go/global_parameters/_snippet.mdx
+  - src/.gen/pages/01-reference/go/global_parameters/global_parameters.mdx
+  - src/.gen/pages/01-reference/go/global_parameters/global_parameters_content.mdx
   - src/.gen/pages/01-reference/go/installation/_snippet.mdx
   - src/.gen/pages/01-reference/go/installation/installation.mdx
   - src/.gen/pages/01-reference/go/installation/installation_content.mdx
@@ -4093,6 +4018,20 @@ generatedFiles:
   - src/.gen/pages/01-reference/go/resources/activities/get_server_activities/get_server_activities_content.mdx
   - src/.gen/pages/01-reference/go/resources/activities/activities.mdx
   - src/.gen/pages/01-reference/go/resources/activities/activities_content.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_source_connection_information/_header.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_source_connection_information/_parameters.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_source_connection_information/_response.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_source_connection_information/_usage.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_source_connection_information/get_source_connection_information.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_source_connection_information/get_source_connection_information_content.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_transient_token/_header.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_transient_token/_parameters.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_transient_token/_response.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_transient_token/_usage.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_transient_token/get_transient_token.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/get_transient_token/get_transient_token_content.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/authentication.mdx
+  - src/.gen/pages/01-reference/go/resources/authentication/authentication_content.mdx
   - src/.gen/pages/01-reference/go/resources/butler/get_butler_tasks/_header.mdx
   - src/.gen/pages/01-reference/go/resources/butler/get_butler_tasks/_parameters.mdx
   - src/.gen/pages/01-reference/go/resources/butler/get_butler_tasks/_response.mdx
@@ -4163,12 +4102,6 @@ generatedFiles:
   - src/.gen/pages/01-reference/go/resources/library/get_library/_usage.mdx
   - src/.gen/pages/01-reference/go/resources/library/get_library/get_library.mdx
   - src/.gen/pages/01-reference/go/resources/library/get_library/get_library_content.mdx
-  - src/.gen/pages/01-reference/go/resources/library/get_library_items/_header.mdx
-  - src/.gen/pages/01-reference/go/resources/library/get_library_items/_parameters.mdx
-  - src/.gen/pages/01-reference/go/resources/library/get_library_items/_response.mdx
-  - src/.gen/pages/01-reference/go/resources/library/get_library_items/_usage.mdx
-  - src/.gen/pages/01-reference/go/resources/library/get_library_items/get_library_items.mdx
-  - src/.gen/pages/01-reference/go/resources/library/get_library_items/get_library_items_content.mdx
   - src/.gen/pages/01-reference/go/resources/library/get_metadata/_header.mdx
   - src/.gen/pages/01-reference/go/resources/library/get_metadata/_parameters.mdx
   - src/.gen/pages/01-reference/go/resources/library/get_metadata/_response.mdx
@@ -4337,20 +4270,6 @@ generatedFiles:
   - src/.gen/pages/01-reference/go/resources/search/perform_voice_search/perform_voice_search_content.mdx
   - src/.gen/pages/01-reference/go/resources/search/search.mdx
   - src/.gen/pages/01-reference/go/resources/search/search_content.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_source_connection_information/_header.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_source_connection_information/_parameters.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_source_connection_information/_response.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_source_connection_information/_usage.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_source_connection_information/get_source_connection_information.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_source_connection_information/get_source_connection_information_content.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_transient_token/_header.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_transient_token/_parameters.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_transient_token/_response.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_transient_token/_usage.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_transient_token/get_transient_token.mdx
-  - src/.gen/pages/01-reference/go/resources/security/get_transient_token/get_transient_token_content.mdx
-  - src/.gen/pages/01-reference/go/resources/security/security.mdx
-  - src/.gen/pages/01-reference/go/resources/security/security_content.mdx
   - src/.gen/pages/01-reference/go/resources/server/get_available_clients/_header.mdx
   - src/.gen/pages/01-reference/go/resources/server/get_available_clients/_parameters.mdx
   - src/.gen/pages/01-reference/go/resources/server/get_available_clients/_response.mdx
@@ -4482,12 +4401,16 @@ generatedFiles:
   - src/pages/go/client_sdks/_meta.json
   - src/pages/go/custom_http_client/_meta.json
   - src/pages/go/errors/_meta.json
+  - src/pages/go/global_parameters/_meta.json
   - src/pages/go/installation/_meta.json
   - src/pages/go/security_options/_meta.json
   - src/pages/go/server_options/_meta.json
   - src/pages/go/activities/cancel_server_activities/_meta.json
   - src/pages/go/activities/get_server_activities/_meta.json
   - src/pages/go/activities/_meta.json
+  - src/pages/go/authentication/get_source_connection_information/_meta.json
+  - src/pages/go/authentication/get_transient_token/_meta.json
+  - src/pages/go/authentication/_meta.json
   - src/pages/go/butler/get_butler_tasks/_meta.json
   - src/pages/go/butler/start_all_tasks/_meta.json
   - src/pages/go/butler/start_task/_meta.json
@@ -4501,7 +4424,6 @@ generatedFiles:
   - src/pages/go/library/get_file_hash/_meta.json
   - src/pages/go/library/get_libraries/_meta.json
   - src/pages/go/library/get_library/_meta.json
-  - src/pages/go/library/get_library_items/_meta.json
   - src/pages/go/library/get_metadata/_meta.json
   - src/pages/go/library/get_metadata_children/_meta.json
   - src/pages/go/library/get_on_deck/_meta.json
@@ -4529,17 +4451,11 @@ generatedFiles:
   - src/pages/go/playlists/_meta.json
   - src/pages/go/plex/get_pin/_meta.json
   - src/pages/go/plex/get_token/_meta.json
-  - src/pages/go/plex/tv/get_pin/_meta.json
-  - src/pages/go/plex/tv/get_token/_meta.json
-  - src/pages/go/plex/tv/_meta.json
   - src/pages/go/plex/_meta.json
   - src/pages/go/search/get_search_results/_meta.json
   - src/pages/go/search/perform_search/_meta.json
   - src/pages/go/search/perform_voice_search/_meta.json
   - src/pages/go/search/_meta.json
-  - src/pages/go/security/get_source_connection_information/_meta.json
-  - src/pages/go/security/get_transient_token/_meta.json
-  - src/pages/go/security/_meta.json
   - src/pages/go/server/get_available_clients/_meta.json
   - src/pages/go/server/get_devices/_meta.json
   - src/pages/go/server/get_my_plex_account/_meta.json
@@ -4584,6 +4500,22 @@ generatedFiles:
   - src/.gen/pages/01-reference/curl/resources/activities/get_server_activities/get_server_activities_content.mdx
   - src/.gen/pages/01-reference/curl/resources/activities/activities.mdx
   - src/.gen/pages/01-reference/curl/resources/activities/activities_content.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_source_connection_information/_authentication.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_source_connection_information/_header.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_source_connection_information/_parameters.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_source_connection_information/_response.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_source_connection_information/_usage.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_source_connection_information/get_source_connection_information.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_source_connection_information/get_source_connection_information_content.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_transient_token/_authentication.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_transient_token/_header.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_transient_token/_parameters.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_transient_token/_response.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_transient_token/_usage.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_transient_token/get_transient_token.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/get_transient_token/get_transient_token_content.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/authentication.mdx
+  - src/.gen/pages/01-reference/curl/resources/authentication/authentication_content.mdx
   - src/.gen/pages/01-reference/curl/resources/butler/get_butler_tasks/_authentication.mdx
   - src/.gen/pages/01-reference/curl/resources/butler/get_butler_tasks/_header.mdx
   - src/.gen/pages/01-reference/curl/resources/butler/get_butler_tasks/_parameters.mdx
@@ -4665,13 +4597,6 @@ generatedFiles:
   - src/.gen/pages/01-reference/curl/resources/library/get_library/_usage.mdx
   - src/.gen/pages/01-reference/curl/resources/library/get_library/get_library.mdx
   - src/.gen/pages/01-reference/curl/resources/library/get_library/get_library_content.mdx
-  - src/.gen/pages/01-reference/curl/resources/library/get_library_items/_authentication.mdx
-  - src/.gen/pages/01-reference/curl/resources/library/get_library_items/_header.mdx
-  - src/.gen/pages/01-reference/curl/resources/library/get_library_items/_parameters.mdx
-  - src/.gen/pages/01-reference/curl/resources/library/get_library_items/_response.mdx
-  - src/.gen/pages/01-reference/curl/resources/library/get_library_items/_usage.mdx
-  - src/.gen/pages/01-reference/curl/resources/library/get_library_items/get_library_items.mdx
-  - src/.gen/pages/01-reference/curl/resources/library/get_library_items/get_library_items_content.mdx
   - src/.gen/pages/01-reference/curl/resources/library/get_metadata/_authentication.mdx
   - src/.gen/pages/01-reference/curl/resources/library/get_metadata/_header.mdx
   - src/.gen/pages/01-reference/curl/resources/library/get_metadata/_parameters.mdx
@@ -4866,22 +4791,6 @@ generatedFiles:
   - src/.gen/pages/01-reference/curl/resources/search/perform_voice_search/perform_voice_search_content.mdx
   - src/.gen/pages/01-reference/curl/resources/search/search.mdx
   - src/.gen/pages/01-reference/curl/resources/search/search_content.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_source_connection_information/_authentication.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_source_connection_information/_header.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_source_connection_information/_parameters.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_source_connection_information/_response.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_source_connection_information/_usage.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_source_connection_information/get_source_connection_information.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_source_connection_information/get_source_connection_information_content.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_transient_token/_authentication.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_transient_token/_header.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_transient_token/_parameters.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_transient_token/_response.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_transient_token/_usage.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_transient_token/get_transient_token.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/get_transient_token/get_transient_token_content.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/security.mdx
-  - src/.gen/pages/01-reference/curl/resources/security/security_content.mdx
   - src/.gen/pages/01-reference/curl/resources/server/get_available_clients/_authentication.mdx
   - src/.gen/pages/01-reference/curl/resources/server/get_available_clients/_header.mdx
   - src/.gen/pages/01-reference/curl/resources/server/get_available_clients/_parameters.mdx
@@ -5026,6 +4935,9 @@ generatedFiles:
   - src/pages/curl/activities/cancel_server_activities/_meta.json
   - src/pages/curl/activities/get_server_activities/_meta.json
   - src/pages/curl/activities/_meta.json
+  - src/pages/curl/authentication/get_source_connection_information/_meta.json
+  - src/pages/curl/authentication/get_transient_token/_meta.json
+  - src/pages/curl/authentication/_meta.json
   - src/pages/curl/butler/get_butler_tasks/_meta.json
   - src/pages/curl/butler/start_all_tasks/_meta.json
   - src/pages/curl/butler/start_task/_meta.json
@@ -5067,9 +4979,6 @@ generatedFiles:
   - src/pages/curl/playlists/_meta.json
   - src/pages/curl/plex/get_pin/_meta.json
   - src/pages/curl/plex/get_token/_meta.json
-  - src/pages/curl/plex/tv/get_pin/_meta.json
-  - src/pages/curl/plex/tv/get_token/_meta.json
-  - src/pages/curl/plex/tv/_meta.json
   - src/pages/curl/plex/_meta.json
   - src/pages/curl/search/get_search_results/_meta.json
   - src/pages/curl/search/perform_search/_meta.json
