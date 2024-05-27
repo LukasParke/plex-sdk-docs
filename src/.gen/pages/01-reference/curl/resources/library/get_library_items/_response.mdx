@@ -19,4 +19,17 @@ import StatusCode from '@/src/components/StatusCode';
         
     </Collapsible>
   </Tab>
+  {/* prettier-ignore */}
+  <Tab title={<StatusCode code={"400"} />}>
+    _No response body._
+  </Tab>
+  {/* prettier-ignore */}
+  <Tab title={<StatusCode code={"401"} />}>
+    *JSON object*
+    <Collapsible defaultOpen openLabel={Labels.showProperties} closeLabel={Labels.hideProperties}>
+      ##### `errors` _array (optional)_
+          
+        
+    </Collapsible>
+  </Tab>
 </TabbedSection>
