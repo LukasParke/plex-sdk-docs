@@ -11,7 +11,20 @@ curl http://10.10.10.47:32400/:/prefs \
   {
     "MediaContainer": {
       "size": 161,
-      "Setting": []
+      "Setting": [
+        {
+          "id": "EnableDatabaseTrace",
+          "label": "",
+          "summary": "",
+          "type": "bool",
+          "default": false,
+          "value": false,
+          "hidden": true,
+          "advanced": false,
+          "group": "",
+          "enumValues": "1:admin only|2:everyone"
+        }
+      ]
     }
   }
 ```
