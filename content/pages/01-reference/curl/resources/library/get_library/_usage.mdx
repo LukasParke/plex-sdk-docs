@@ -22,9 +22,61 @@ curl http://10.10.10.47:32400/library/sections/1000 \
       "title1": "Movies",
       "viewGroup": "secondary",
       "viewMode": 65592,
-      "Directory": [],
-      "Type": [],
-      "FieldType": []
+      "Directory": [
+        {
+          "key": "search?type=1",
+          "title": "Search...",
+          "secondary": true,
+          "prompt": "Search Movies",
+          "search": true
+        }
+      ],
+      "Type": [
+        {
+          "key": "/library/sections/1/all?type=1",
+          "type": "movie",
+          "title": "Movies",
+          "active": false,
+          "Filter": [
+            {
+              "filter": "label",
+              "filterType": "string",
+              "key": "/library/sections/1/label",
+              "title": "Labels",
+              "type": "filter"
+            }
+          ],
+          "Sort": [
+            {
+              "default": "asc",
+              "defaultDirection": "desc",
+              "descKey": "random:desc",
+              "firstCharacterKey": "/library/sections/1/firstCharacter",
+              "key": "random",
+              "title": "Randomly"
+            }
+          ],
+          "Field": [
+            {
+              "key": "label",
+              "title": "Label",
+              "type": "tag",
+              "subType": "bitrate"
+            }
+          ]
+        }
+      ],
+      "FieldType": [
+        {
+          "type": "resolution",
+          "Operator": [
+            {
+              "key": "=",
+              "title": "is"
+            }
+          ]
+        }
+      ]
     }
   }
 ```
