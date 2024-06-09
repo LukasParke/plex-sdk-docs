@@ -10,13 +10,14 @@ You can override the default server globally by passing a server index to the `s
 ```typescript
 import { PlexAPI } from "@lukehagar/plexjs";
 
-async function run() {
-    const sdk = new PlexAPI({
-        serverIdx: 0,
-        accessToken: "<YOUR_API_KEY_HERE>",
-    });
+const plexAPI = new PlexAPI({
+    serverIdx: 0,
+    accessToken: "<YOUR_API_KEY_HERE>",
+    xPlexClientIdentifier: "Postman",
+});
 
-    const result = await sdk.server.getServerCapabilities();
+async function run() {
+    const result = await plexAPI.server.getServerCapabilities();
 
     // Handle the result
     console.log(result);
@@ -40,13 +41,14 @@ The default server can also be overridden globally by passing a URL to the `serv
 ```typescript
 import { PlexAPI } from "@lukehagar/plexjs";
 
-async function run() {
-    const sdk = new PlexAPI({
-        serverURL: "{protocol}://{ip}:{port}",
-        accessToken: "<YOUR_API_KEY_HERE>",
-    });
+const plexAPI = new PlexAPI({
+    serverURL: "{protocol}://{ip}:{port}",
+    accessToken: "<YOUR_API_KEY_HERE>",
+    xPlexClientIdentifier: "Postman",
+});
 
-    const result = await sdk.server.getServerCapabilities();
+async function run() {
+    const result = await plexAPI.server.getServerCapabilities();
 
     // Handle the result
     console.log(result);
@@ -62,15 +64,12 @@ The server URL can also be overridden on a per-operation basis, provided a serve
 ```typescript
 import { PlexAPI } from "@lukehagar/plexjs";
 
+const plexAPI = new PlexAPI({
+    xPlexClientIdentifier: "Postman",
+});
+
 async function run() {
-    const sdk = new PlexAPI({
-        accessToken: "<YOUR_API_KEY_HERE>",
-    });
-
-    const xPlexClientIdentifier = "<value>";
-    const strong = false;
-
-    const result = await sdk.plex.getPin(xPlexClientIdentifier, strong, {
+    const result = await plexAPI.plex.getPin(false, "Postman", {
         serverURL: "https://plex.tv/api/v2",
     });
 
