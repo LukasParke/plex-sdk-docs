@@ -43,7 +43,7 @@
     "js-yaml": "4.1.0",
     "js-yaml-loader": "1.2.2",
     "lodash": "4.17.21",
-    "next": "13.5.5",
+    "next": "15.5.18",
     "next-compose-plugins": "^2.2.1",
     "next-themes": "0.2.1",
     "nextra": "2.13.2",
