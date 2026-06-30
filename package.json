@@ -49,7 +49,7 @@
     "nextra": "2.13.2",
     "@speakeasy-sdks/nextra-theme-docs": "2.13.2",
     "node-sass-json-importer": "4.3.0",
-    "pnpm": "8.7.6",
+    "pnpm": "10.34.4",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-loading-overlay": "1.0.1",
